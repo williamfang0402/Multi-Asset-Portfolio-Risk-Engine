@@ -1,0 +1,4 @@
+Method,Confidence,Horizon (days),VaR (%),ES (%),VaR ($),ES ($)
+Historical,95%,1,1.0957,1.6791,10956.74,16791.2
+Parametric,95%,1,1.1289,1.4243,11289.33,14243.09
+Monte Carlo,95%,1,1.1191,1.4335,11191.0,14334.9

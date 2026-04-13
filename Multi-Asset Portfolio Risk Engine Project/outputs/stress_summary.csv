@@ -1,0 +1,6 @@
+Scenario,Description,Portfolio Return,P&L ($),Vol Multiplier,Stressed VaR (%),Stressed ES (%),Worst 10-day Loss ($)
+Rate Hike +100bps,Parallel 100bp upward shift in long rates; equity mildly negative.,-0.058,-58000.0,1.25,10.054,11.214,166466.23
+Rate Hike +200bps,"Aggressive 200bp hike, bond-heavy drawdown.",-0.108,-108000.0,1.5,15.973,17.364,238835.07
+Volatility Spike,Volatility regime shift (VIX surge) with moderate equity sell-off.,-0.078,-78000.0,2.0,14.81,16.665,253572.75
+Stagflation,"Equities down, bonds down simultaneously (1970s-style).",-0.096,-96000.0,1.75,15.691,17.314,249203.91
+Flight to Quality,"Equity crash, bond rally (classic risk-off).",-0.044,-44000.0,1.5,9.573,10.964,174835.07
