@@ -3,8 +3,8 @@
 A Python-based risk engine that quantifies and stress-tests exposure for a
 multi-asset portfolio of equities (**SPY**) and long-duration Treasuries
 (**TLT**). The engine computes **Value at Risk (VaR)** and **Expected
-Shortfall (ES)** using three complementary methodologies, runs a suite of
-macroeconomic stress scenarios, and produces publication-quality charts.
+Shortfall (ES)** using three complementary methodologies, runs
+macroeconomic stress scenarios, and produces charts to visualize results.
 
 ---
 
